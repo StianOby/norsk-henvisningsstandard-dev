@@ -20,7 +20,7 @@
     <category citation-format="note"/>
     <category field="law"/>
     <summary>Norwegian legal citation style based on "Veiledning for henvisninger i juridiske tekster" (February 2019). Variant with short form notes (bibliography required).</summary>
-    <updated>2026-11-19T21:42:55+00:00</updated>
+    <updated>2026-12-09T11:30:00+00:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>
   <locale xml:lang="nb">
@@ -202,16 +202,11 @@
   </macro>
   <macro name="issued">
     <choose>
-      <if type="personal_communication" variable="accessed">
-        <date variable="accessed" prefix="(" suffix=")">
-          <date-part name="year"/>
-        </date>
-      </if>
-      <else-if variable="issued">
+      <if variable="issued">
         <date prefix="(" suffix=")" variable="issued">
           <date-part name="year"/>
         </date>
-      </else-if>
+      </if>
       <!-- Continuously updated commentaries have no date, so the year they were read is used instead -->
       <else-if type="entry-encyclopedia" variable="archive accessed" match="all">
         <date prefix="(" suffix=")" variable="accessed">
@@ -526,8 +521,8 @@
       </else-if>
     </choose>
   </macro>
-  <!-- Broadcasts without an author, such as most radio and TV, put the title in the author's place -->
-  <macro name="broadcast-short">
+  <!-- Short form for broadcasts, interviews and presentations. Those without an author, such as most radio and TV, put the title in the author's place -->
+  <macro name="author-or-title-short">
     <group delimiter=" ">
       <choose>
         <if variable="author">
@@ -539,6 +534,106 @@
       </choose>
       <text macro="issued"/>
     </group>
+  </macro>
+  <!-- Interviews (guide 11.2): the interviewee and their position, "intervjuet av" the interviewer, then the date and place. CSL has no variable for a person's position, so it is entered in Extra as "annote: …". The guide's format has no title, so it is used only when there is no interviewee -->
+  <macro name="interview-bib">
+    <group delimiter=", ">
+      <choose>
+        <if variable="author">
+          <text macro="author-full"/>
+          <text variable="annote"/>
+        </if>
+        <else>
+          <text macro="title"/>
+        </else>
+      </choose>
+      <names variable="interviewer">
+        <label form="verb" suffix=" "/>
+        <name delimiter-precedes-last="never" and="text"/>
+      </names>
+      <text macro="issued-full-date"/>
+      <text variable="publisher-place"/>
+    </group>
+    <text macro="locator-first-note"/>
+    <choose>
+      <if variable="DOI">
+        <text macro="DOI"/>
+      </if>
+      <else-if variable="URL">
+        <group prefix=", ">
+          <text variable="URL"/>
+          <text macro="retrieved-date"/>
+        </group>
+      </else-if>
+    </choose>
+  </macro>
+  <!-- Presentations and lectures (guide 12.1): the speaker, the title, the kind of presentation (Zotero "Type") "på" the event (Zotero "Meeting Name") and the date, then the place -->
+  <macro name="speech-bib">
+    <group delimiter=", ">
+      <text macro="author-full"/>
+      <text macro="title"/>
+      <choose>
+        <if variable="genre">
+          <group delimiter=" ">
+            <text variable="genre" text-case="lowercase"/>
+            <group delimiter=" ">
+              <text term="at"/>
+              <text variable="event-title"/>
+            </group>
+            <text macro="issued-full-date"/>
+          </group>
+        </if>
+        <!-- Without a Type, "på" has nothing to attach to, so the event stands alone -->
+        <else>
+          <text variable="event-title"/>
+          <text macro="issued-full-date"/>
+        </else>
+      </choose>
+      <text variable="publisher-place"/>
+    </group>
+    <text macro="locator-first-note"/>
+    <choose>
+      <if variable="DOI">
+        <text macro="DOI"/>
+      </if>
+      <else-if variable="URL">
+        <group prefix=", ">
+          <text variable="URL"/>
+          <text macro="retrieved-date"/>
+        </group>
+      </else-if>
+    </choose>
+  </macro>
+  <!-- Unpublished manuscripts. The guide has no section of their own, so they follow unpublished theses (guide 9.1.4): the author, the title, the kind of manuscript (Zotero "Type"), the institution, the place and the date, or "u.å." without one -->
+  <macro name="manuscript-bib">
+    <group delimiter=", ">
+      <text macro="author-full"/>
+      <text macro="title"/>
+      <!-- Not lowercased like a presentation's Type, as it often holds a series name, such as "CLEER Papers 2016/5" -->
+      <text variable="genre"/>
+      <text variable="publisher"/>
+      <text variable="publisher-place"/>
+      <choose>
+        <if variable="issued">
+          <text macro="issued-full-date"/>
+        </if>
+        <else>
+          <text term="no date" form="short"/>
+        </else>
+      </choose>
+    </group>
+    <text macro="locator-first-note"/>
+    <choose>
+      <if variable="DOI">
+        <text macro="DOI"/>
+      </if>
+      <else-if variable="URL">
+        <group prefix=", ">
+          <text variable="URL"/>
+          <text macro="accessed-date"/>
+        </group>
+      </else-if>
+    </choose>
   </macro>
   <macro name="thesis-bib">
     <group delimiter=", ">
@@ -599,10 +694,53 @@
       </group>
     </group>
   </macro>
+  <!-- Letters and e-mails (guide 13): who the statement comes from and the date, with the title, the kind of correspondence (Zotero "Type" on letters) and the recipient as context -->
   <macro name="personal_communication-bib">
-    <group delimiter=" ">
+    <group delimiter=", ">
       <text macro="author-full"/>
-      <text macro="issued"/>
+      <text macro="title"/>
+      <group delimiter=" ">
+        <text variable="genre" text-case="lowercase"/>
+        <names variable="recipient">
+          <label form="verb" suffix=" "/>
+          <name delimiter-precedes-last="never" and="text"/>
+        </names>
+        <text macro="issued-full-date"/>
+      </group>
+      <!-- Outside the group above, which would hide a term standing alone -->
+      <choose>
+        <if variable="issued" match="none">
+          <text term="no date" form="short"/>
+        </if>
+      </choose>
+      <text variable="archive"/>
+      <text variable="archive_location"/>
+    </group>
+    <text macro="locator-first-note"/>
+    <choose>
+      <if variable="DOI">
+        <text macro="DOI"/>
+      </if>
+      <else-if variable="URL">
+        <group prefix=", ">
+          <text variable="URL"/>
+          <text macro="accessed-date"/>
+        </group>
+      </else-if>
+    </choose>
+  </macro>
+  <!-- The guide asks for the date in every reference to a letter or e-mail, so the short form gives it in full, not just the year -->
+  <macro name="personal_communication-short">
+    <group delimiter=" ">
+      <text macro="author-short"/>
+      <choose>
+        <if variable="issued">
+          <text macro="issued-full-date" prefix="(" suffix=")"/>
+        </if>
+        <else>
+          <text term="no date" form="short" prefix="(" suffix=")"/>
+        </else>
+      </choose>
     </group>
   </macro>
   <macro name="treaty-details">
@@ -720,8 +858,12 @@
               </else>
             </choose>
           </else-if>
-          <!-- Broadcasts: the locator is a timestamp with label, so a comma keeps it apart from the date -->
-          <else-if type="broadcast">
+          <!-- Broadcasts, interviews and presentations: the locator is a timestamp with label, so a comma keeps it apart from the date or place -->
+          <else-if type="broadcast interview speech" match="any">
+            <text macro="locator" prefix=", "/>
+          </else-if>
+          <!-- Manuscripts end on a date, not a publisher and year as books do, so a comma keeps the locator apart from it -->
+          <else-if type="manuscript personal_communication" match="any">
             <text macro="locator" prefix=", "/>
           </else-if>
           <else>
@@ -735,12 +877,12 @@
     <layout delimiter="; ">
       <group delimiter=" ">
         <choose>
-          <if type="book thesis chapter entry-encyclopedia paper-conference article-journal article-newspaper article-magazine post-weblog" match="any">
+          <if type="book thesis manuscript chapter entry-encyclopedia paper-conference article-journal article-newspaper article-magazine post-weblog" match="any">
             <text macro="author-short"/>
             <text macro="issued"/>
           </if>
-          <else-if type="broadcast">
-            <text macro="broadcast-short"/>
+          <else-if type="broadcast interview speech" match="any">
+            <text macro="author-or-title-short"/>
           </else-if>
           <!-- EU acts: Statute with Pages, see the macro "eu-legislation" -->
           <else-if type="legislation" variable="page" match="all">
@@ -808,7 +950,7 @@
             <text macro="webpage-post-bib"/>
           </else-if>
           <else-if type="personal_communication">
-            <text macro="personal_communication-bib"/>
+            <text macro="personal_communication-short"/>
           </else-if>
           <else-if type="report">
             <choose>
@@ -880,6 +1022,15 @@
         </else-if>
         <else-if type="broadcast">
           <text macro="broadcast-bib" suffix="."/>
+        </else-if>
+        <else-if type="interview">
+          <text macro="interview-bib" suffix="."/>
+        </else-if>
+        <else-if type="speech">
+          <text macro="speech-bib" suffix="."/>
+        </else-if>
+        <else-if type="manuscript">
+          <text macro="manuscript-bib" suffix="."/>
         </else-if>
         <else-if type="personal_communication">
           <text macro="personal_communication-bib" suffix="."/>

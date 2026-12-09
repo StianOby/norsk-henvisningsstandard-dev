@@ -20,7 +20,7 @@ if (mode === '--dev') {
     console.log(`\n=== ${variant} (nb-NO)`);
     const { items } = renderAll(style, dev, 'nb-NO');
     for (const item of dev) {
-      console.log(`\n${item.id}  ${item.title.slice(0, 70)}`);
+      console.log(`\n${item.id}  ${(item.title || "").slice(0, 70)}`);
       for (const [form, text] of Object.entries(items[item.id])) {
         console.log(`  ${form.padEnd(18)}${text}`);
       }

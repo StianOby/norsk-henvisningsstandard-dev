@@ -143,6 +143,50 @@
     "_dev": true
   },
   {
+    "id": "2RHFXZZZ",
+    "type": "interview",
+    "abstract": "In the interview, Helen Keller presented her views on the achievements of the ECtHR and explained into more details her dissenting opinions in a few selected cases International law expert Helen Keller was appointed Judge at the European Court of Human Rights in respect of Switzerland in 2011. She was a member of the United Nations Human Rights Committee (2008-2011), a visiting researcher at the ECtHR in Strasbourg (2009) and is a professor of law at Zurich University.",
+    "medium": "Video",
+    "note": "annote: dommer ved Den europeiske menneskerettighetsdomstolen",
+    "publisher-place": "Oslo",
+    "title": "Interview with Judge Helen Keller",
+    "URL": "https://www.jus.uio.no/english/services/knowledge/podcast/guest-lectures/2014/keller.html",
+    "author": [
+      {
+        "family": "Keller",
+        "given": "Helen"
+      }
+    ],
+    "interviewer": [
+      {
+        "family": "Ulfstein",
+        "given": "Geir"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          9,
+          8
+        ]
+      ]
+    },
+    "_folders": [
+      "Intervjuer og foredrag"
+    ],
+    "_dev": true
+  },
+  {
     "id": "2VIC7UWT",
     "type": "legal_case",
     "authority": "International Court of Justice",
@@ -219,6 +263,39 @@
       "Litteratur"
     ],
     "_dev": false
+  },
+  {
+    "id": "3EFBRIWY",
+    "type": "personal_communication",
+    "archive": "Riksarkivet",
+    "archive_location": "RA/S-1002/B/Ba/L0048 «Brevordnere», kopimappe",
+    "genre": "Brev",
+    "language": "nb",
+    "author": [
+      {
+        "family": "Justitiarius i Høyesterett",
+        "given": ""
+      }
+    ],
+    "recipient": [
+      {
+        "family": "Justisdepartementet",
+        "given": ""
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1944,
+          10,
+          31
+        ]
+      ]
+    },
+    "_folders": [
+      "Brev, e-post, m.v."
+    ],
+    "_dev": true
   },
   {
     "id": "4FSQR5H4",
@@ -543,7 +620,7 @@
       ]
     },
     "_folders": [
-      "Diverse"
+      "Avis/TV/Radio/Podcast"
     ],
     "_dev": false
   },
@@ -1121,6 +1198,31 @@
     "_dev": false
   },
   {
+    "id": "CTMPVPC7",
+    "type": "manuscript",
+    "genre": "upublisert manuskript",
+    "title": "Å forebygge er bedre enn å reparere: Om forhåndskontroll med lovgivning",
+    "author": [
+      {
+        "family": "Taube",
+        "given": "Caroline"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2010,
+          8,
+          31
+        ]
+      ]
+    },
+    "_folders": [
+      "Manuskripter"
+    ],
+    "_dev": true
+  },
+  {
     "id": "CVRSDV72",
     "type": "legislation",
     "container-title": "OJ 2016 L",
@@ -1154,6 +1256,35 @@
       "EU-regelverk"
     ],
     "_dev": false
+  },
+  {
+    "id": "D8WCHGE5",
+    "type": "speech",
+    "event-title": "EU og rettens funksjon på dyrevernområdet",
+    "language": "nb-NO",
+    "publisher-place": "Oslo",
+    "shortTitle": "Løfting av kylling etter bena for transport",
+    "title": "Løfting av kylling etter bena for transport: Et EØS-rettslig perspektiv",
+    "title-short": "Løfting av kylling etter bena for transport",
+    "author": [
+      {
+        "family": "Johansen",
+        "given": "Stian Øby"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          17
+        ]
+      ]
+    },
+    "_folders": [
+      "Intervjuer og foredrag"
+    ],
+    "_dev": true
   },
   {
     "id": "DJR25HPZ",
@@ -1368,6 +1499,47 @@
       "EU-regelverk"
     ],
     "_dev": false
+  },
+  {
+    "id": "HH3FWGWW",
+    "type": "manuscript",
+    "genre": "SHARES Briefing Paper",
+    "shortTitle": "SHARES Briefing Paper – EU Accession to the ECHR",
+    "title": "A New Framework for Allocating International Responsibility: the EU Accession to the European Convention on Human Rights",
+    "title-short": "SHARES Briefing Paper – EU Accession to the ECHR",
+    "URL": "http://www.sharesproject.nl/wp-content/uploads/2014/01/Binder11.pdf",
+    "author": [
+      {
+        "family": "den Heijer",
+        "given": "Maarten"
+      },
+      {
+        "family": "Nollkaemper",
+        "given": "André"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          1,
+          31
+        ]
+      ]
+    },
+    "_folders": [
+      "Manuskripter"
+    ],
+    "_dev": true
   },
   {
     "id": "HKKZ7GZE",
@@ -1670,7 +1842,7 @@
       ]
     },
     "_folders": [
-      "TV/Radio/Podcast"
+      "Avis/TV/Radio/Podcast"
     ],
     "_dev": false
   },
@@ -1810,7 +1982,7 @@
       ]
     },
     "_folders": [
-      "TV/Radio/Podcast"
+      "Avis/TV/Radio/Podcast"
     ],
     "_dev": false
   },
@@ -1961,6 +2133,32 @@
     "_dev": false
   },
   {
+    "id": "MXP2R92L",
+    "type": "personal_communication",
+    "archive_location": "ref. 19/863 EO TRR/jcn",
+    "genre": "Brev",
+    "language": "nb",
+    "author": [
+      {
+        "family": "Lovavdelingen i Justis- og beredskapsdepartementet",
+        "given": ""
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          4,
+          15
+        ]
+      ]
+    },
+    "_folders": [
+      "Brev, e-post, m.v."
+    ],
+    "_dev": true
+  },
+  {
     "id": "N57XBGBK",
     "type": "entry-encyclopedia",
     "archive": "Lovdata Pro",
@@ -2057,6 +2255,47 @@
     "_dev": false
   },
   {
+    "id": "P5HWKNUJ",
+    "type": "manuscript",
+    "abstract": "The European Union is one of the most powerful and autonomous international organization in existence. But the powers of the Union are not subject to external judicial review – despite the fact that all of its 27 member states have submitted themselves to the jurisdiction of the European Court of Human Rights (ECtHR).This is set to change. Following the entry into force of the Treaty of Lisbon, the Union is obliged to accede to the European Convention on Human Rights (ECHR). Negotiations on the modalities of accession hit a critical point in the summer of 2011, when the expert group tasked with drafting an accession treaty published its final draft. Further negotiations on the basis of this draft are expected to conclude in 2012.Even prior to the Union’s accession, the ECtHR has had to deal with cases involving Union acts. Such cases raise delicate issues. In addition to their obligations under EU law, the member states also have obligations under the ECHR. There is an obvious potential for conflict between the two. But, if a Union act is inconsistent with the ECHR, the EU member states will nevertheless be obliged under Union law to implement it. In other words, they are forced into a conflict of international obligations.As this paper shows, the ECtHR has approached these delicate issues very cautiously. It has sought to solve the dilemmas faced by the EU member states by granting them a margin of discretion so wide that it may almost be characterized as a de facto immunity. While this approach might have prevented an immediate crisis between the Union’s and the ECHR’s legal orders, it is argued that the cost of this solution is a reduced effectiveness of the European system of human rights protection.The ECHR is written with state parties in mind, and relies heavily on concepts such as territory, sovereignty and nationality. However, the Union is not a state, but an international organization comprised of 27 member states. The Accession Agreement is supposed to act as a lubricant between the Union's multi-leveled system of governance and the ECHR system. Drawing on the draft Accession Agreement, this paper analyzes how the ECtHR will apply the basic concepts underlying the Convention in relation to the Union – including issues such as attribution of responsibility between the Union and its member states, the level of scrutiny applicable to Union acts, and the scope of the principle of subsidiarity.This paper is ~40,000 words in length, and was handed in as a Master's thesis at the University of Oslo, Faculty of Law in April 2012.",
+    "genre": "University of Oslo Faculty of Law Legal Studies Research Paper Series No. 2012-29",
+    "license": "All rights reserved",
+    "number-of-pages": "125",
+    "shortTitle": "The European Union's Accession to the ECHR",
+    "source": "SSRN",
+    "title": "The European Union's Accession to the ECHR: As Seen from Strasbourg",
+    "title-short": "The European Union's Accession to the ECHR",
+    "URL": "https://ssrn.com/abstract=2142446",
+    "author": [
+      {
+        "family": "Johansen",
+        "given": "Stian Øby"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2012,
+          9,
+          6
+        ]
+      ]
+    },
+    "_folders": [
+      "Manuskripter"
+    ],
+    "_dev": true
+  },
+  {
     "id": "P8KS3TUZ",
     "type": "entry-encyclopedia",
     "abstract": "Sovereignty — Jurisdiction of states, passive personality principle — Jurisdiction of states, protective principle — Jurisdiction of states, universality principle — Jurisdiction of states, conflicts — Customary international law — Comity — State practice — Immunity from jurisdiction, states",
@@ -2093,6 +2332,46 @@
       "Litteratur"
     ],
     "_dev": false
+  },
+  {
+    "id": "PDNN7SBT",
+    "type": "speech",
+    "abstract": "A good part of my scholarly effort is dedicated to thinking about how knowledge, insight and creativity can be translated and brought into the classroom. By this I do not mean rhetoric or teaching techniques, or teaching how to do research but the most profound and effective way of engaging our students with the actual content of that which it is our responsibility to teach. A well designed and creative class should, but does not in today's academia, count as much as a well designed and creative article. Taking this route will not, I hope, only honor the memory of Eli Lauterpacht in the most meaningful way I can think of, but perhaps also make a more lasting contribution than any 'scholarly' lecture.",
+    "event-title": "The Eli Lauterpacht Lecture 2019",
+    "language": "en",
+    "publisher-place": "Cambridge",
+    "shortTitle": "Taking Teaching Seriously",
+    "title": "Taking Teaching Seriously: How to Teach Treaty Interpretation",
+    "title-short": "Taking Teaching Seriously",
+    "URL": "https://www.lcil.cam.ac.uk/press/events/2019/04/eli-lauterpacht-lecture-2019-taking-teaching-seriously-how-teach-treaty",
+    "author": [
+      {
+        "family": "Weiler",
+        "given": "Joseph H. H."
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          2019,
+          12,
+          3
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          10,
+          11
+        ]
+      ]
+    },
+    "_folders": [
+      "Intervjuer og foredrag"
+    ],
+    "_dev": true
   },
   {
     "id": "PJ2M9SHV",
@@ -2216,6 +2495,36 @@
     "_dev": false
   },
   {
+    "id": "QET8QC7H",
+    "type": "personal_communication",
+    "note": "genre: e-post",
+    "author": [
+      {
+        "family": "EFTA-sekretariatet",
+        "given": ""
+      }
+    ],
+    "recipient": [
+      {
+        "family": "Europakommisjonen",
+        "given": ""
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          11,
+          25
+        ]
+      ]
+    },
+    "_folders": [
+      "Brev, e-post, m.v."
+    ],
+    "_dev": true
+  },
+  {
     "id": "QGLPZZ59",
     "type": "article-newspaper",
     "abstract": "Tine, en av de største aktørene i norsk matvareindustri, har vunnet i Høyesterett mot konkurrenten Synnøve Finden i striden om Jarlsberg-ost.",
@@ -2248,9 +2557,77 @@
       ]
     },
     "_folders": [
-      "Diverse"
+      "Avis/TV/Radio/Podcast"
     ],
     "_dev": false
+  },
+  {
+    "id": "R5ZUFUC2",
+    "type": "personal_communication",
+    "archive_location": "ref. 2018/00092-010 RBR/ggr 247",
+    "genre": "Brev",
+    "language": "nb-NO",
+    "title": "Trident Juncture 2018 – pålegg og anvisninger fra Riksadvokaten",
+    "URL": "https://www.riksadvokaten.no/wp-content/uploads/2018/08/Trident-Juncture-brev-fra-RA.pdf",
+    "author": [
+      {
+        "family": "Riksadvokaten",
+        "given": ""
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2018",
+          6,
+          27
+        ]
+      ]
+    },
+    "_folders": [
+      "Brev, e-post, m.v."
+    ],
+    "_dev": true
+  },
+  {
+    "id": "RDL5VSJR",
+    "type": "personal_communication",
+    "genre": "Brev",
+    "language": "nb",
+    "author": [
+      {
+        "family": "Kultur- og likestillingsdepartementet",
+        "given": ""
+      }
+    ],
+    "recipient": [
+      {
+        "family": "Europakommisjonen",
+        "given": ""
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          2,
+          8
+        ]
+      ]
+    },
+    "_folders": [
+      "Brev, e-post, m.v."
+    ],
+    "_dev": true
   },
   {
     "id": "REMA8B8D",
@@ -2376,6 +2753,33 @@
       "Forarbeider og andre regjerings-/stortingsdokumenter"
     ],
     "_dev": false
+  },
+  {
+    "id": "SCFWCRZ9",
+    "type": "speech",
+    "event-title": "Nordisk juristmøte",
+    "genre": "utdelt manus til innledningsforedrag",
+    "publisher-place": "Helsingfors",
+    "title": "Folkrätten i de nordiska länderna på 1900-talet",
+    "author": [
+      {
+        "family": "Koskenniemi",
+        "given": "Martti"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          8,
+          24
+        ]
+      ]
+    },
+    "_folders": [
+      "Intervjuer og foredrag"
+    ],
+    "_dev": true
   },
   {
     "id": "SQ6F2MV4",
@@ -2775,7 +3179,7 @@
       ]
     },
     "_folders": [
-      "TV/Radio/Podcast"
+      "Avis/TV/Radio/Podcast"
     ],
     "_dev": false
   },
@@ -3080,6 +3484,37 @@
     "_dev": true
   },
   {
+    "id": "YZE8GDE9",
+    "type": "personal_communication",
+    "language": "en",
+    "note": "genre: tekstmelding",
+    "author": [
+      {
+        "family": "Trump",
+        "given": "Donald J."
+      }
+    ],
+    "recipient": [
+      {
+        "family": "Støre",
+        "given": "Jonas Gahr"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          18
+        ]
+      ]
+    },
+    "_folders": [
+      "Brev, e-post, m.v."
+    ],
+    "_dev": true
+  },
+  {
     "id": "Z4VJNBH7",
     "type": "legislation",
     "language": "English",
@@ -3248,7 +3683,7 @@
       ]
     },
     "_folders": [
-      "TV/Radio/Podcast"
+      "Avis/TV/Radio/Podcast"
     ],
     "_dev": false
   }
