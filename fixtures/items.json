@@ -116,8 +116,11 @@
     "abstract": "Reference for a preliminary ruling: Giudice conciliatore di Milano - Italy",
     "authority": "ECJ",
     "language": "en",
+    "note": "annote: dom av 15. juli 1964 [P], <i>Costa mot ENEL</i>, sak 6/64, ECLI:EU:C:1964:66",
     "number": "Case 6/64",
+    "shortTitle": "<i>Costa mot ENEL</i> [P] 6/64",
     "title": "Flaminio Costa v ENEL",
+    "title-short": "<i>Costa mot ENEL</i> [P] 6/64",
     "URL": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:61964CJ0006",
     "accessed": {
       "date-parts": [
@@ -138,6 +141,7 @@
       ]
     },
     "_folders": [
+      "Annote-test",
       "International rettspraksis - p.t. ikke mulig å støtte"
     ],
     "_dev": true
@@ -1782,8 +1786,11 @@
   {
     "id": "J5C9AUW8",
     "type": "legal_case",
-    "note": "Handyside v. UK [PC], no. 5493/72 (1976)",
+    "authority": "European Court of Human Rights",
+    "note": "annote: <i>Handyside mot</i> UK [P], no. 5493/72, [1976] Series A no 24",
+    "shortTitle": "<i>Handyside mot UK</i> [P] 1976, no. 5493/72",
     "title": "Handyside v. UK",
+    "title-short": "<i>Handyside mot UK</i> [P] 1976, no. 5493/72",
     "URL": "http://cmiskp.echr.coe.int/tkp197/viewprof.asp?sessionId=83796579&skin=hudoc-en&portal=hbkm&item=1&highlight=5493/72",
     "accessed": {
       "date-parts": [
@@ -1804,6 +1811,7 @@
       ]
     },
     "_folders": [
+      "Annote-test",
       "International rettspraksis - p.t. ikke mulig å støtte"
     ],
     "_dev": true
@@ -1991,8 +1999,11 @@
     "abstract": "Reference for a preliminary ruling — Services in the internal market — Directive 2006/123/EC — Scope — Article 2(2)(c) — Exclusion of electronic communications services and networks — Article 4(1) — Concept of ‘service’ — Retail trade in goods — Chapter III — Freedom of establishment of service providers — Applicability in purely internal situations — Article 15 — Requirements to be evaluated — Territorial restriction — Zoning plan prohibiting the activity of retail trade in goods other than bulky goods in geographical zones situated outside the city centre — Protection of the urban environment — Authorisation of electronic communications services and networks — Directive 2002/20/EC — Financial payments attached to rights to install facilities for a public electronic communications network",
     "authority": "ECJ",
     "language": "en",
+    "note": "annote: dom av 30. januar 2018 [GC], <i>Visser</i>, forente saker C-360/15 og C-31/16, ECLI:EU:C:2018:44",
     "number": "Joined Cases C-360/15 and C-31/16",
+    "shortTitle": "<i>Visser</i> [GC] C-360/15 og C-31/16",
     "title": "College van Burgemeester en Wethouders van de gemeente Amersfoort v X BV and Visser Vastgoed Beleggingen BV v Raad van de gemeente Appingedam",
+    "title-short": "<i>Visser</i> [GC] C-360/15 og C-31/16",
     "URL": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:62015CJ0360",
     "accessed": {
       "date-parts": [
@@ -2013,6 +2024,7 @@
       ]
     },
     "_folders": [
+      "Annote-test",
       "International rettspraksis - p.t. ikke mulig å støtte"
     ],
     "_dev": true
@@ -2924,11 +2936,11 @@
     "abstract": "Article 3 EEA – Article 7 EEA – Form and method of implementation of directives – Directive 2004/38/EC – Free movement of EEA nationals – Restrictions on right of entry – Procedural safeguards\n\nRequest for an Advisory Opinion from the EFTA Court by Hæstiréttur Íslands received on 6 December 2012 in the case of Jan Anfinn Wahl v the Icelandic State.",
     "authority": "EFTA Court",
     "language": "English",
-    "note": "E-15/12 Wahl [2013]",
+    "note": "annote: sak E-15/12, <i>Wahl</i> [2013]",
     "number": "E-15/12",
-    "shortTitle": "Wahl v. Iceland",
+    "shortTitle": "sak E-15/12, <i>Wahl</i>",
     "title": "Jan Anfinn Wahl v. Iceland",
-    "title-short": "Wahl v. Iceland",
+    "title-short": "sak E-15/12, <i>Wahl</i>",
     "URL": "http://www.eftacourt.int/uploads/tx_nvcases/15_12_Judgment_EN_01.pdf",
     "author": [
       {
@@ -2955,6 +2967,7 @@
       ]
     },
     "_folders": [
+      "Annote-test",
       "International rettspraksis - p.t. ikke mulig å støtte"
     ],
     "_dev": true
@@ -3145,8 +3158,10 @@
     "type": "legal_case",
     "authority": "Permanent Court of International Justice",
     "language": "English",
-    "note": "The Case of the SS Lotus (France v Turkey) (Judgment) PCIJ Rep Series A No 10 (1927)",
+    "note": "annote: <i>The Case of the SS Lotus (France v Turkey) (Judgment)</i> PCIJ Rep Series A No 10 (1927)",
+    "shortTitle": "<i>Lotus</i>",
     "title": "The Case of the S.S. Lotus, France v. Turkey, Judgment",
+    "title-short": "<i>Lotus</i>",
     "URL": "http://www.worldcourts.com/pcij/eng/decisions/1927.09.07_lotus.htm",
     "author": [
       {
@@ -3173,6 +3188,7 @@
       ]
     },
     "_folders": [
+      "Annote-test",
       "International rettspraksis - p.t. ikke mulig å støtte"
     ],
     "_dev": true
