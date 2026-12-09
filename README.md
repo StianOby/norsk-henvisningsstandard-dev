@@ -66,6 +66,32 @@ to the regular style before removing the test copy from Zotero.
 
 Set `NORSK_TEMPLATE` to a file path to test a modified copy of the template.
 
+## From Zotero to CSL
+
+The style never sees a Zotero item. It sees only the CSL item that Zotero exports: a CSL type and
+CSL variables. Before designing support for a source, check what its Zotero item type becomes:
+
+- [CSL specification](https://docs.citationstyles.org/en/stable/specification.html): the elements,
+  variables and conditions a style can use.
+- [Zotero to CSL mapping](https://pobrien333.github.io/zot2csl/): which Zotero field feeds which CSL
+  variable, per item type.
+- [Zotero schema](https://raw.githubusercontent.com/zotero/zotero-schema/master/schema.json): the
+  machine-readable source, under `csl`. Prefer it if the mapping page disagrees.
+
+Several Zotero item types export to the same CSL type, and a style can't tell them apart (schema
+version 45):
+
+| CSL type | Zotero item types |
+| --- | --- |
+| `personal_communication` | Letter, E-mail, Instant Message |
+| `broadcast` | Podcast, TV Broadcast, Radio Broadcast |
+| `motion_picture` | Film, Video Recording |
+| `document` | Document, Attachment, Note |
+
+Within a shared CSL type, the only differences that reach the style are which fields each Zotero type
+has. For example, a Letter's Type becomes `genre`, but an E-mail has no Type field, so the style can't
+print "e-post" for an E-mail unless `genre` is set through Extra.
+
 ## CSL processor
 
 Zotero doesn't use the `citeproc` package from npm, which hasn't been updated since 2023. It keeps its
