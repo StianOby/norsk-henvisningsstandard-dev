@@ -116,6 +116,10 @@
       <if variable="author editor" match="any">
         <text macro="author-full"/>
       </if>
+      <!-- Reports without an author print the institution as author -->
+      <else-if type="report" variable="publisher" match="all">
+        <text variable="publisher"/>
+      </else-if>
       <else>
         <text variable="title"/>
       </else>
@@ -743,6 +747,70 @@
       </choose>
     </group>
   </macro>
+  <!-- Reports (guide 10, with series as in 9.1.4): the literature pattern, with the kind of report (Zotero "Type") and its number, and any series, after the title. Without an author, the institution (CSL publisher) stands as author, as the guide asks for organisations -->
+  <macro name="report-author">
+    <choose>
+      <if variable="author editor" match="any">
+        <text macro="author-full"/>
+      </if>
+      <else>
+        <text variable="publisher"/>
+      </else>
+    </choose>
+  </macro>
+  <macro name="report-bib">
+    <group delimiter=", ">
+      <text macro="report-author"/>
+      <text macro="title"/>
+      <group delimiter=" ">
+        <text variable="genre"/>
+        <text variable="number"/>
+      </group>
+      <group delimiter=" ">
+        <text variable="collection-title"/>
+        <text variable="collection-number"/>
+      </group>
+      <group delimiter=" ">
+        <choose>
+          <if variable="author editor" match="any">
+            <text variable="publisher"/>
+          </if>
+        </choose>
+        <text macro="issued-no-parenthesis"/>
+      </group>
+    </group>
+    <text macro="locator-first-note"/>
+    <choose>
+      <if variable="DOI">
+        <text macro="DOI"/>
+      </if>
+      <else-if variable="URL">
+        <group prefix=", ">
+          <text variable="URL"/>
+          <text macro="accessed-date"/>
+        </group>
+      </else-if>
+    </choose>
+  </macro>
+  <macro name="report-short">
+    <group delimiter=" ">
+      <choose>
+        <if variable="author editor" match="any">
+          <text macro="author-short"/>
+        </if>
+        <else-if variable="publisher">
+          <text variable="publisher"/>
+        </else-if>
+        <else-if variable="title-short">
+          <text macro="title-short"/>
+        </else-if>
+        <else>
+          <text macro="title"/>
+        </else>
+      </choose>
+      <text macro="issued"/>
+    </group>
+  </macro>
   <macro name="treaty-details">
     <group delimiter=" ">
       <!-- In the CSL specification, "Date Variables", it is stated under "available-date": "the date a treaty was made available for signing". In (legal) citation of treaties, and in the style in question, date enacted and date in force is used. Date enacted and the date a treaty is opened for signature is usually the same date, thus "available-date" is used for date enacted. -->
@@ -953,16 +1021,7 @@
             <text macro="personal_communication-short"/>
           </else-if>
           <else-if type="report">
-            <choose>
-              <if variable="author" match="none">
-                <text variable="title"/>
-                <text macro="issued"/>
-              </if>
-              <else>
-                <text macro="author-short"/>
-                <text macro="issued"/>
-              </else>
-            </choose>
+            <text macro="report-short"/>
           </else-if>
           <else>
             <text variable="title"/>
@@ -1034,6 +1093,9 @@
         </else-if>
         <else-if type="personal_communication">
           <text macro="personal_communication-bib" suffix="."/>
+        </else-if>
+        <else-if type="report">
+          <text macro="report-bib" suffix="."/>
         </else-if>
         <else>
           <text macro="default-bib" suffix="."/>

@@ -270,7 +270,7 @@
     "archive": "Riksarkivet",
     "archive_location": "RA/S-1002/B/Ba/L0048 «Brevordnere», kopimappe",
     "genre": "Brev",
-    "language": "nb",
+    "language": "nb-NO",
     "author": [
       {
         "family": "Justitiarius i Høyesterett",
@@ -294,6 +294,81 @@
     },
     "_folders": [
       "Brev, e-post, m.v."
+    ],
+    "_dev": true
+  },
+  {
+    "id": "49P5W7YY",
+    "type": "report",
+    "abstract": "Dette er den aller første spørreundersøkelsen blant bosatte arbeidsinnvandrere i Norge. Til sammen 1000 polske og&nbsp;litauiske arbeidstakere er blitt spurt om arbeids- og levekår.&nbsp;Flertallet av dem har bodd i Norge i en årrekke, er fast ansatt&nbsp;og i liten grad utsatt for dårlig behandling på jobb. Samtidig&nbsp;er arbeidsinnvandrerne konsentrert i bestemte deler av arbeidsmarkedet, har lavere inntekt enn gjennomsnittet av norske lønnstakere og eier i mindre grad sin egen bolig.",
+    "genre": "Fafo-rapport",
+    "ISBN": "978-82-324-0599-2",
+    "ISSN": "2387-6859",
+    "language": "nb-NO",
+    "number": "2021:14",
+    "publisher": "Fafo",
+    "title": "Arbeids- og levekår for bosatte arbeidsinnvandrere fra Polen og Litauen",
+    "URL": "https://www.fafo.no/images/pub/2021/20781.pdf",
+    "author": [
+      {
+        "family": "Ødegård",
+        "given": "Anne Mette"
+      },
+      {
+        "family": "Andersen",
+        "given": "Rolf K."
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "_folders": [
+      "Rapporter"
+    ],
+    "_dev": true
+  },
+  {
+    "id": "4DSXAZTR",
+    "type": "report",
+    "abstract": "Arbeidsgruppen gjennomgår prosessene fra forslag til EØS-rettsakt planlegges i EU til den er gjennomført i norsk rett, og oppfølging av rettspraksis fra EFTA-domstolen og EU-domstolen. Arbeidsgruppen kommer med en rekke anbefalinger knyttet til hele prosessen. I tillegg anbefaler arbeidsgruppen tiltak for å gjøre lov og forskrift som gjennomfører EØS-rettsakter mer tilgjengelig for brukerne og forvaltningen. Arbeidsgruppen foreslår også endringer i utredningsinstruksen.",
+    "language": "nb-NO",
+    "shortTitle": "Departementenes EØS-arbeid",
+    "title": "Departementenes EØS-arbeid: Rapport fra en interdepartemental arbeidsgruppe",
+    "title-short": "Departementenes EØS-arbeid",
+    "URL": "https://www.regjeringen.no/contentassets/66bfc3cfe6564edfb3d0de236aa328cb/departementenes-eos-arbeid.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          6,
+          28
+        ]
+      ]
+    },
+    "_folders": [
+      "Rapporter"
     ],
     "_dev": true
   },
@@ -427,6 +502,40 @@
       "Litteratur"
     ],
     "_dev": false
+  },
+  {
+    "id": "5LF8DQ7P",
+    "type": "report",
+    "abstract": "Innovasjon Noreg finansierer prosjekt utan å dokumentere prosjektets potensial for vekst- og lønsemd i over halvparten av sakene Riksrevisjonen har gjennomgått.",
+    "collection-number": "3:7 (2026–2027)",
+    "collection-title": "Dokument",
+    "ISBN": "978-82-8229-670-0",
+    "language": "nn-NO",
+    "publisher": "Riksrevisjonen",
+    "title": "Innovasjon Noreg bør forbetre sin praksis for å utløyse prosjekta med størst potensial for vekst og verdiskaping",
+    "URL": "https://www.riksrevisjonen.no/globalassets/rapporter/no-2026-2027/dei-naringsretta-innovasjonsverkemidla-til-innovasjon-noreg-og-noregs-forskingsrad.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ]
+    },
+    "_folders": [
+      "Rapporter"
+    ],
+    "_dev": true
   },
   {
     "id": "5UPCNBFK",
@@ -2137,7 +2246,7 @@
     "type": "personal_communication",
     "archive_location": "ref. 19/863 EO TRR/jcn",
     "genre": "Brev",
-    "language": "nb",
+    "language": "nb-NO",
     "author": [
       {
         "family": "Lovavdelingen i Justis- og beredskapsdepartementet",
@@ -2497,6 +2606,7 @@
   {
     "id": "QET8QC7H",
     "type": "personal_communication",
+    "language": "en",
     "note": "genre: e-post",
     "author": [
       {
@@ -2564,7 +2674,6 @@
   {
     "id": "R5ZUFUC2",
     "type": "personal_communication",
-    "archive_location": "ref. 2018/00092-010 RBR/ggr 247",
     "genre": "Brev",
     "language": "nb-NO",
     "title": "Trident Juncture 2018 – pålegg og anvisninger fra Riksadvokaten",
@@ -2602,7 +2711,7 @@
     "id": "RDL5VSJR",
     "type": "personal_communication",
     "genre": "Brev",
-    "language": "nb",
+    "language": "en",
     "author": [
       {
         "family": "Kultur- og likestillingsdepartementet",
@@ -3395,6 +3504,42 @@
     },
     "_folders": [
       "International rettspraksis - p.t. ikke mulig å støtte"
+    ],
+    "_dev": true
+  },
+  {
+    "id": "XJ9J6X9N",
+    "type": "report",
+    "abstract": "The 2023 edition of the OECD Employment Outlook examines the latest labour market developments in OECD countries. It focuses, in particular, on the evolution of labour demand and widespread shortages, as well as on wage developments in times of high inflation and related policies. It also takes stock of the current evidence on the impact of artificial intelligence (AI) on the labour market. Progress in AI has been such that, in many areas, its outputs have become almost indistinguishable from that of humans, and the landscape continues to change quickly, as recent developments in large language models have shown. This, combined with the falling costs of developing and adopting AI systems, suggests that OECD countries may be on the verge of a technological revolution that could fundamentally change the workplace. While there are many potential benefits from AI, there are also significant risks that need to be urgently addressed, despite the uncertainty about the short- to medium-term evolution of AI. This edition investigates how to get the balance right in addressing the possible negative effects of AI on labour market outcomes while not stifling its benefits.",
+    "DOI": "10.1787/08785bba-en",
+    "language": "en",
+    "note": "ISBN: 9789264599369",
+    "publisher": "OECD",
+    "shortTitle": "OECD Employment Outlook 2023",
+    "source": "www.oecd.org",
+    "title": "OECD Employment Outlook 2023: Artificial Intelligence and the Labour Market",
+    "title-short": "OECD Employment Outlook 2023",
+    "URL": "https://www.oecd.org/en/publications/oecd-employment-outlook-2023_08785bba-en.html",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          9
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          7,
+          11
+        ]
+      ]
+    },
+    "_folders": [
+      "Rapporter"
     ],
     "_dev": true
   },
