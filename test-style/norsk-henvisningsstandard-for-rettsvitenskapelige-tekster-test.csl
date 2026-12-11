@@ -25,7 +25,6 @@
   </info>
   <locale xml:lang="nb">
     <terms>
-      <term name="and others">et al.</term>
       <term name="accessed">lest</term>
       <!-- Hack: utilize terms not used by the style for treaty-specific terms -->
       <term name="in press">i kraft</term>
@@ -35,7 +34,6 @@
   </locale>
   <locale xml:lang="nn">
     <terms>
-      <term name="and others">et al.</term>
       <term name="accessed">lest</term>
       <!-- Hack: utilize terms not used by the style for treaty-specific terms -->
       <term name="in press">i kraft</term>
@@ -128,7 +126,6 @@
   <macro name="author-short">
     <names variable="author">
       <name form="short" delimiter-precedes-last="never" and="text"/>
-      <et-al term="and others"/>
       <substitute>
         <names variable="editor"/>
       </substitute>
@@ -140,7 +137,6 @@
       <if position="first subsequent" match="any">
         <names variable="author">
           <name delimiter-precedes-last="never" and="text"/>
-          <et-al term="and others"/>
           <substitute>
             <text macro="editor"/>
           </substitute>
@@ -149,7 +145,6 @@
       <else>
         <names variable="author">
           <name delimiter-precedes-last="never" name-as-sort-order="first" and="text"/>
-          <et-al term="and others"/>
           <substitute>
             <text macro="editor-invert"/>
           </substitute>
@@ -160,14 +155,12 @@
   <macro name="editor">
     <names variable="editor">
       <name delimiter-precedes-last="never" and="text"/>
-      <et-al term="and others"/>
       <label prefix=" (" suffix=")" form="short"/>
     </names>
   </macro>
   <macro name="editor-invert">
     <names variable="editor">
       <name delimiter-precedes-last="never" name-as-sort-order="first" and="text"/>
-      <et-al term="and others"/>
       <label prefix=" (" suffix=")" form="short"/>
     </names>
   </macro>
@@ -821,7 +814,6 @@
           <text term="henceforth"/>
           <names variable="author">
             <name delimiter-precedes-last="never" et-al-min="99" and="text"/>
-            <et-al term="and others"/>
           </names>
         </group>
         <group delimiter=" ">
@@ -1031,7 +1023,7 @@
       </group>
     </layout>
   </citation>
-  <bibliography hanging-indent="true" entry-spacing="0" et-al-min="4" et-al-use-first="1">
+  <bibliography hanging-indent="true" entry-spacing="0" et-al-min="11" et-al-use-first="7" delimiter-precedes-et-al="never">
     <sort>
       <key macro="type-sorting"/>
       <key macro="legal_case-authority"/>

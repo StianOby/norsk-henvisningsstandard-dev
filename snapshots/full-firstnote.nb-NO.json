@@ -10,13 +10,13 @@
       "bibliography": "LG-2008-135938 (*Tomt i LNF-område*)."
     },
     "2EPM5WLF": {
-      "first": "Marthe Kristine Fjeld Dystland, Ida Sørebø og Fredrik Bøckman Finstad, «Article 7 [Binding effect and implementation of EU legal acts]», i *Agreement on the European Economic Area: A Commentary*, Finn Arnesen et al. (red.), Nomos 2018, s. 248–270. DOI: https://doi.org/10.5771/9783845275796-248",
-      "firstLocator": "Marthe Kristine Fjeld Dystland, Ida Sørebø og Fredrik Bøckman Finstad, «Article 7 [Binding effect and implementation of EU legal acts]», i *Agreement on the European Economic Area: A Commentary*, Finn Arnesen et al. (red.), Nomos 2018, s. 248–270, på s.~3. DOI: https://doi.org/10.5771/9783845275796-248",
+      "first": "Marthe Kristine Fjeld Dystland, Ida Sørebø og Fredrik Bøckman Finstad, «Article 7 [Binding effect and implementation of EU legal acts]», i *Agreement on the European Economic Area: A Commentary*, Finn Arnesen mfl. (red.), Nomos 2018, s. 248–270. DOI: https://doi.org/10.5771/9783845275796-248",
+      "firstLocator": "Marthe Kristine Fjeld Dystland, Ida Sørebø og Fredrik Bøckman Finstad, «Article 7 [Binding effect and implementation of EU legal acts]», i *Agreement on the European Economic Area: A Commentary*, Finn Arnesen mfl. (red.), Nomos 2018, s. 248–270, på s.~3. DOI: https://doi.org/10.5771/9783845275796-248",
       "subsequent": "Dystland, Sørebø og Finstad (2018)",
       "subsequentLocator": "Dystland, Sørebø og Finstad (2018) s.~3",
       "ibid": "Dystland, Sørebø og Finstad (2018)",
       "ibidLocator": "Dystland, Sørebø og Finstad (2018) s.~3",
-      "bibliography": "Dystland, Marthe Kristine Fjeld, Ida Sørebø og Fredrik Bøckman Finstad, «Article 7 [Binding effect and implementation of EU legal acts]», i *Agreement on the European Economic Area: A Commentary*, Finn Arnesen et al. (red.), Nomos 2018, s. 248–270. DOI: https://doi.org/10.5771/9783845275796-248."
+      "bibliography": "Dystland, Marthe Kristine Fjeld, Ida Sørebø og Fredrik Bøckman Finstad, «Article 7 [Binding effect and implementation of EU legal acts]», i *Agreement on the European Economic Area: A Commentary*, Finn Arnesen, Halvard Haukeland Fredriksen, Hans Petter Graver, Ola Mestad og Christoph Vedder (red.), Nomos 2018, s. 248–270. DOI: https://doi.org/10.5771/9783845275796-248."
     },
     "2IK3YFMK": {
       "first": "NUT 1966: 1 Innstilling om ombudsmannskontroll med kommunalforvaltningen",
@@ -196,7 +196,7 @@
       "subsequentLocator": "Veiledning for henvisning i juridiske tekster s.~3",
       "ibid": "Veiledning for henvisning i juridiske tekster",
       "ibidLocator": "Veiledning for henvisning i juridiske tekster s.~3",
-      "bibliography": "Alvik, Ivar et al., *Veiledning for henvisning i juridiske tekster*, 2019."
+      "bibliography": "Alvik, Ivar, Anne Marie Frøseth, Markus Hoel Lie, Bård Sverre Tuseth og Jonas Jensen, *Veiledning for henvisning i juridiske tekster*, 2019."
     },
     "B95X3ZQA": {
       "first": "Lov 20. juni 2008 nr. 44 om medisinsk og helsefaglig forskning (helseforskningsloven)",
@@ -640,13 +640,13 @@
       "bibliography": "Runde, Andreas, «Prinsippet om EØS-konform tolkning og implikasjoner for norsk rettskildelære» *MarIus* 2022, nr. 566."
     },
     "YEV34Z5H": {
-      "first": "Finn Arnesen et al. (red.), *Agreement on the European Economic Area: A Commentary*, Nomos 2018. DOI: https://doi.org/10.5771/9783845275796",
-      "firstLocator": "Finn Arnesen et al. (red.), *Agreement on the European Economic Area: A Commentary*, Nomos 2018 s.~3. DOI: https://doi.org/10.5771/9783845275796",
-      "subsequent": "Arnesen et al. (2018)",
-      "subsequentLocator": "Arnesen et al. (2018) s.~3",
-      "ibid": "Arnesen et al. (2018)",
-      "ibidLocator": "Arnesen et al. (2018) s.~3",
-      "bibliography": "Arnesen, Finn et al. (red.), *Agreement on the European Economic Area: A Commentary*, Nomos 2018. DOI: https://doi.org/10.5771/9783845275796."
+      "first": "Finn Arnesen mfl. (red.), *Agreement on the European Economic Area: A Commentary*, Nomos 2018. DOI: https://doi.org/10.5771/9783845275796",
+      "firstLocator": "Finn Arnesen mfl. (red.), *Agreement on the European Economic Area: A Commentary*, Nomos 2018 s.~3. DOI: https://doi.org/10.5771/9783845275796",
+      "subsequent": "Arnesen mfl. (2018)",
+      "subsequentLocator": "Arnesen mfl. (2018) s.~3",
+      "ibid": "Arnesen mfl. (2018)",
+      "ibidLocator": "Arnesen mfl. (2018) s.~3",
+      "bibliography": "Arnesen, Finn, Halvard Haukeland Fredriksen, Hans Petter Graver, Ola Mestad og Christoph Vedder (red.), *Agreement on the European Economic Area: A Commentary*, Nomos 2018. DOI: https://doi.org/10.5771/9783845275796."
     },
     "Z4VJNBH7": {
       "first": "Convention for the Protection of Human Rights and Fundamental Freedoms (ECHR), 4. november 1950 (i kraft 3. september 1953) ETS No. 5",
@@ -695,14 +695,14 @@
     }
   },
   "bibliography": [
-    "Alvik, Ivar et al., *Veiledning for henvisning i juridiske tekster*, 2019.",
-    "Arnesen, Finn et al. (red.), *Agreement on the European Economic Area: A Commentary*, Nomos 2018. DOI: https://doi.org/10.5771/9783845275796.",
+    "Alvik, Ivar, Anne Marie Frøseth, Markus Hoel Lie, Bård Sverre Tuseth og Jonas Jensen, *Veiledning for henvisning i juridiske tekster*, 2019.",
+    "Arnesen, Finn, Halvard Haukeland Fredriksen, Hans Petter Graver, Ola Mestad og Christoph Vedder (red.), *Agreement on the European Economic Area: A Commentary*, Nomos 2018. DOI: https://doi.org/10.5771/9783845275796.",
     "Bernt, Jan Fridthjof og Ørnulf Rasmussen, *Frihagens forvaltningsrett*, bind 1, 2. utg., Fagbokforlaget 2010.",
     "Bernt, Jan Fridthjof og Henriette Nilsson Tøssebro, *Norsk lovkommentar: Forvaltningsloven*, Rettsdata.no (lest 4. november 2026).",
     "Bjørneboe, Simen, *Pengespill uten grenser: En analyse av norske reguleringstiltak mot utenlandske pengespill*, Universitetet i Oslo, 3. juni 2024.",
     "Castan, Melissa og James Pattison, «The Bombing of the Rainbow Warrior», *Just cases*, 23. november 2018, https://www.monash.edu/law/news-and-events/podcasts/just-cases/just-cases-season-2-episode-6 (hentet 5. november 2026).",
     "Cebulak, Pola og Marta Morvillo, «The Guardian is Absent: Legality of Border Controls within Schengen before the European Court of Justice», *Verfassungsblog*, 25. mai 2021, https://verfassungsblog.de/the-guardian-is-absent/ (lest 1. juli 2021).",
-    "Dystland, Marthe Kristine Fjeld, Ida Sørebø og Fredrik Bøckman Finstad, «Article 7 [Binding effect and implementation of EU legal acts]», i *Agreement on the European Economic Area: A Commentary*, Finn Arnesen et al. (red.), Nomos 2018, s. 248–270. DOI: https://doi.org/10.5771/9783845275796-248.",
+    "Dystland, Marthe Kristine Fjeld, Ida Sørebø og Fredrik Bøckman Finstad, «Article 7 [Binding effect and implementation of EU legal acts]», i *Agreement on the European Economic Area: A Commentary*, Finn Arnesen, Halvard Haukeland Fredriksen, Hans Petter Graver, Ola Mestad og Christoph Vedder (red.), Nomos 2018, s. 248–270. DOI: https://doi.org/10.5771/9783845275796-248.",
     "Eatwell, Tatyana Jane, *State Responsibility for the Unlawful Conduct of Armed Groups*, University of Cambridge, 22. februar 2020. DOI: https://doi.org/10.17863/CAM.49080.",
     "Emberland, Marius, *Karnov lovkommentarer: Menneskerettsloven*, 9. desember 2024, Lovdata Pro (lest 1. februar 2026).",
     "«EU straffer Norge», *Debatten*, NRK1, 20. november 2025, https://tv.nrk.no/serie/debatten/sesong/202511/episode/NNFA51112025 (hentet 19. november 2026).",
