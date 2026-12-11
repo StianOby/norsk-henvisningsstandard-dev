@@ -20,7 +20,7 @@
     <category citation-format="note"/>
     <category field="law"/>
     <summary>Norwegian legal citation style based on "Veiledning for henvisninger i juridiske tekster" (February 2019). Variant with short form notes (bibliography required).</summary>
-    <updated>2026-12-09T11:30:00+00:00</updated>
+    <updated>2026-12-11T12:00:00+00:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>
   <locale xml:lang="nb">
@@ -1031,7 +1031,7 @@
       </group>
     </layout>
   </citation>
-  <bibliography entry-spacing="0" et-al-min="4" et-al-use-first="1">
+  <bibliography hanging-indent="true" entry-spacing="0" et-al-min="4" et-al-use-first="1">
     <sort>
       <key macro="type-sorting"/>
       <key macro="legal_case-authority"/>
