@@ -336,7 +336,7 @@
     <choose>
       <if variable="container-title">
         <group delimiter=" ">
-          <text variable="container-title"/>
+          <text variable="container-title" form="short"/>
           <text variable="volume"/>
           <group delimiter=" ">
             <label variable="page" form="short"/>
@@ -860,7 +860,7 @@
           <else>
             <group delimiter=" ">
               <text variable="volume"/>
-              <text variable="container-title"/>
+              <text variable="container-title" form="short"/>
               <text variable="page-first"/>
             </group>
           </else>
