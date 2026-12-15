@@ -20,12 +20,13 @@
     <category citation-format="note"/>
     <category field="law"/>
     <summary>Norwegian legal citation style based on "Veiledning for henvisninger i juridiske tekster" (February 2019). Variant with short form notes (bibliography required).</summary>
-    <updated>2026-12-11T12:00:00+00:00</updated>
+    <updated>2026-12-15T12:00:00+00:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>
   <locale xml:lang="nb">
     <terms>
       <term name="accessed">lest</term>
+      <term name="original-work-published">opprinnelig utgitt</term>
       <!-- Hack: utilize terms not used by the style for treaty-specific terms -->
       <term name="in press">i kraft</term>
       <!-- Hack: utilize terms not used by the style for treaty-specific terms -->
@@ -35,6 +36,7 @@
   <locale xml:lang="nn">
     <terms>
       <term name="accessed">lest</term>
+      <term name="original-work-published">opphavleg utgitt</term>
       <!-- Hack: utilize terms not used by the style for treaty-specific terms -->
       <term name="in press">i kraft</term>
       <!-- Hack: utilize terms not used by the style for treaty-specific terms -->
@@ -164,6 +166,13 @@
       <label prefix=" (" suffix=")" form="short"/>
     </names>
   </macro>
+  <!-- Translated books (guide 9.1.2), e.g. "oversatt av Max Knight". For chapters, Zotero does not say whether the chapter or the whole book was translated. -->
+  <macro name="translator">
+    <names variable="translator">
+      <label form="verb" suffix=" "/>
+      <name delimiter-precedes-last="never" and="text"/>
+    </names>
+  </macro>
   <macro name="title-short">
     <choose>
       <if type="article-journal chapter" match="any">
@@ -261,6 +270,15 @@
       </else>
     </choose>
   </macro>
+  <!-- Reprints and translations: "Original Date" in Zotero, e.g. "Archon Books 1970 (opprinnelig utgitt 1927)". Not covered by the guide. Short notes show only the year of the edition used. -->
+  <macro name="original-date">
+    <group delimiter=" " prefix="(" suffix=")">
+      <text term="original-work-published"/>
+      <date variable="original-date">
+        <date-part name="year"/>
+      </date>
+    </group>
+  </macro>
   <macro name="retrieved-from">
     <choose>
       <if type="article-journal">
@@ -304,9 +322,11 @@
       <text macro="title"/>
       <text macro="volume"/>
       <text macro="edition-short"/>
+      <text macro="translator"/>
       <group delimiter=" ">
         <text variable="publisher"/>
         <text macro="issued-no-parenthesis"/>
+        <text macro="original-date"/>
       </group>
     </group>
     <text macro="locator-first-note"/>
@@ -655,9 +675,11 @@
       <text macro="editor"/>
       <text macro="volume"/>
       <text macro="edition-short"/>
+      <text macro="translator"/>
       <group delimiter=" ">
         <text variable="publisher"/>
         <text macro="issued-no-parenthesis"/>
+        <text macro="original-date"/>
       </group>
       <group delimiter=" ">
         <label variable="page" form="short"/>
