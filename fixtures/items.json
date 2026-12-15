@@ -31,6 +31,54 @@
     "_dev": false
   },
   {
+    "id": "2C7TAZLB",
+    "type": "book",
+    "abstract": "'On Law and Justice' is a classic work of twentieth-century legal philosophy. Translated from scratch from the original Danish, this critical edition corrects errors in the original English translation, sheds new light on Ross's work, and resituates it firmly in the context of current debate",
+    "DOI": "10.1093/oso/9780198716105.001.0001",
+    "ISBN": "978-0-19-178436-1",
+    "language": "eng",
+    "publisher": "Oxford University Press",
+    "publisher-place": "Oxford",
+    "source": "K10plus ISBN",
+    "title": "On Law and Justice",
+    "author": [
+      {
+        "family": "Ross",
+        "given": "Alf"
+      }
+    ],
+    "editor": [
+      {
+        "family": "Holtermann",
+        "given": "Jakob v H."
+      }
+    ],
+    "translator": [
+      {
+        "family": "Bindreiter",
+        "given": "Uta"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "original-date": {
+      "date-parts": [
+        [
+          1953
+        ]
+      ]
+    },
+    "_folders": [
+      "original-date og translator"
+    ],
+    "_dev": true
+  },
+  {
     "id": "2EPM5WLF",
     "type": "chapter",
     "container-title": "Agreement on the European Economic Area: A Commentary",
@@ -652,6 +700,42 @@
       "Litteratur"
     ],
     "_dev": false
+  },
+  {
+    "id": "6PNPB48R",
+    "type": "book",
+    "call-number": "KZ1285 .L38 1970",
+    "ISBN": "978-0-208-00814-5",
+    "language": "en",
+    "number-of-pages": "326",
+    "publisher": "Archon Books",
+    "publisher-place": "Hamden, Conn.",
+    "source": "Library of Congress ISBN",
+    "title": "Private Law Sources and Analogies of International Law",
+    "author": [
+      {
+        "family": "Lauterpacht",
+        "given": "Hersch"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1970
+        ]
+      ]
+    },
+    "original-date": {
+      "date-parts": [
+        [
+          1927
+        ]
+      ]
+    },
+    "_folders": [
+      "original-date og translator"
+    ],
+    "_dev": true
   },
   {
     "id": "7B8XH929",
@@ -2347,6 +2431,42 @@
     "_dev": false
   },
   {
+    "id": "NQ43YRHZ",
+    "type": "article-journal",
+    "container-title": "Questions of International Law",
+    "issue": "46",
+    "note": "number: 46",
+    "page": "5-18",
+    "title": "International Law Commission and role of subsequent practice as a means of interpretation under Articles 31 and 32 VCLT",
+    "URL": "https://www.qil-qdi.org/wp-content/uploads/2018/01/02_Subsequent-Practice_Kadelbach_FIN-2.pdf",
+    "author": [
+      {
+        "family": "Kadelbach",
+        "given": "Stefan"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          14
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "_folders": [
+      "Litteratur"
+    ],
+    "_dev": false
+  },
+  {
     "id": "NTAB79G8",
     "type": "legislation",
     "container-title": "Forskrift",
@@ -2845,6 +2965,42 @@
       "Forarbeider og andre regjerings-/stortingsdokumenter"
     ],
     "_dev": false
+  },
+  {
+    "id": "S8YRB7Q6",
+    "type": "book",
+    "abstract": "A landmark in the development of modern jurisprudence, the pure theory of law defines law as a system of coercive norms created by the state that rests on the validity of a generally accepted Grundnorm, or basic norm, such as the supremacy of the Constitution. Entirely self-supporting, it rejects any concept derived from metaphysics, politics, ethics, sociology, or the natural sciences. Beginning with the medieval reception of Roman law, traditional jurisprudence has maintained a dual system of \"subjective\" law (the rights of a person) and \"objective\" law (the system of norms). Throughout history this dualism has been a useful tool for putting the law in the service of politics, especially by rulers or dominant political parties. The pure theory of law destroys this dualism by replacing it with a unitary system of objective positive law that is insulated from political manipulation.",
+    "edition": "2",
+    "ISBN": "978-1-58477-578-2",
+    "language": "English",
+    "number-of-pages": "366",
+    "publisher": "University of California Press",
+    "publisher-place": "Los Angeles, California",
+    "source": "Google Books",
+    "title": "Pure Theory of Law",
+    "author": [
+      {
+        "family": "Kelsen",
+        "given": "Hans"
+      }
+    ],
+    "translator": [
+      {
+        "family": "Knight",
+        "given": "Max"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1967
+        ]
+      ]
+    },
+    "_folders": [
+      "original-date og translator"
+    ],
+    "_dev": true
   },
   {
     "id": "SBHZB5WB",
