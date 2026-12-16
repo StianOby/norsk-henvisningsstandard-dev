@@ -74,7 +74,7 @@
       ]
     },
     "_folders": [
-      "original-date og translator"
+      "original-date, translator, monografi-editor"
     ],
     "_dev": true
   },
@@ -733,7 +733,7 @@
       ]
     },
     "_folders": [
-      "original-date og translator"
+      "original-date, translator, monografi-editor"
     ],
     "_dev": true
   },
@@ -820,6 +820,63 @@
       "Avis/TV/Radio/Podcast"
     ],
     "_dev": false
+  },
+  {
+    "id": "8HC33AAT",
+    "type": "book",
+    "abstract": "An influential English translation of a work which had a profound impact on the ideas of the American founders. Chitty brought it to the attention of 19th century English readers and it was brought up to date with additional notes by Ingraham in the 1850s.",
+    "language": "English",
+    "publisher": "T. & J.W. Johnson & Co",
+    "publisher-place": "Philadelphia",
+    "shortTitle": "The Law of Nations",
+    "title": "The Law of Nations: Or, Principles of the Law of Nature Applied to the Conduct and Affairs of Nations and Sovereigns",
+    "title-short": "The Law of Nations",
+    "URL": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2245/Vattel_1379_Bk.pdf",
+    "author": [
+      {
+        "family": "Vattel",
+        "given": "Emer de"
+      }
+    ],
+    "editor": [
+      {
+        "family": "Chitty",
+        "given": "Joseph"
+      }
+    ],
+    "contributor": [
+      {
+        "family": "Ingraham",
+        "given": "Edward Duncan"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          2022,
+          12,
+          8
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          1883
+        ]
+      ]
+    },
+    "original-date": {
+      "date-parts": [
+        [
+          1852
+        ]
+      ]
+    },
+    "_folders": [
+      "original-date, translator, monografi-editor"
+    ],
+    "_dev": true
   },
   {
     "id": "8IWQD6WJ",
@@ -2537,6 +2594,53 @@
     "_dev": true
   },
   {
+    "id": "P6YWW6S9",
+    "type": "book",
+    "edition": "2",
+    "ISBN": "978-0-421-88610-0",
+    "language": "English",
+    "number-of-pages": "969",
+    "publisher": "Sweet & Maxwell",
+    "source": "Primo",
+    "title": "Constitutional Law of the European Union",
+    "author": [
+      {
+        "family": "Lenaerts",
+        "given": "Koen"
+      },
+      {
+        "family": "Van Nuffel",
+        "given": "Piet"
+      }
+    ],
+    "editor": [
+      {
+        "family": "Bray",
+        "given": "Robert"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          2014,
+          9,
+          24
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "_folders": [
+      "original-date, translator, monografi-editor"
+    ],
+    "_dev": true
+  },
+  {
     "id": "P8KS3TUZ",
     "type": "entry-encyclopedia",
     "abstract": "Sovereignty — Jurisdiction of states, passive personality principle — Jurisdiction of states, protective principle — Jurisdiction of states, universality principle — Jurisdiction of states, conflicts — Customary international law — Comity — State practice — Immunity from jurisdiction, states",
@@ -2672,6 +2776,50 @@
       "Lover og forskrifter"
     ],
     "_dev": false
+  },
+  {
+    "id": "PW63ZRM8",
+    "type": "book",
+    "edition": "8",
+    "language": "eng",
+    "number-of-pages": "1129",
+    "publisher": "Longmans, Green and Co.",
+    "source": "Internet Archive",
+    "title": "International Law: A Treatise",
+    "URL": "http://archive.org/details/in.ernet.dli.2015.459764",
+    "volume": "1 (Peace)",
+    "author": [
+      {
+        "family": "Oppenheim",
+        "given": "Lassa"
+      }
+    ],
+    "editor": [
+      {
+        "family": "Lauterpacht",
+        "given": "Hersch"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          2024,
+          11,
+          8
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          1955
+        ]
+      ]
+    },
+    "_folders": [
+      "original-date, translator, monografi-editor"
+    ],
+    "_dev": true
   },
   {
     "id": "PZ3RALHT",
@@ -2998,7 +3146,7 @@
       ]
     },
     "_folders": [
-      "original-date og translator"
+      "original-date, translator, monografi-editor"
     ],
     "_dev": true
   },
