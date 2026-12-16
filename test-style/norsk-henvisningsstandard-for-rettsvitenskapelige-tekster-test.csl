@@ -20,7 +20,7 @@
     <category citation-format="note"/>
     <category field="law"/>
     <summary>Norwegian legal citation style based on "Veiledning for henvisninger i juridiske tekster" (February 2019). Variant with short form notes (bibliography required).</summary>
-    <updated>2026-12-15T12:00:00+00:00</updated>
+    <updated>2026-12-16T12:00:00+00:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>
   <locale xml:lang="nb">
@@ -303,6 +303,17 @@
       </else>
     </choose>
   </macro>
+  <!-- Books with both an author and an editor, e.g. "8. utg., redigert av Hersch Lauterpacht". Not covered by the guide, but compare translators (9.1.2). The wording is neutral because the data does not say whether the editor continued the author's work or only edited the book. Without an author, the editor stands in the author's place. -->
+  <macro name="book-editor">
+    <choose>
+      <if variable="author editor" match="all">
+        <names variable="editor">
+          <label form="verb" suffix=" "/>
+          <name delimiter-precedes-last="never" and="text"/>
+        </names>
+      </if>
+    </choose>
+  </macro>
   <macro name="volume">
     <choose>
       <if variable="volume">
@@ -322,6 +333,7 @@
       <text macro="title"/>
       <text macro="volume"/>
       <text macro="edition-short"/>
+      <text macro="book-editor"/>
       <text macro="translator"/>
       <group delimiter=" ">
         <text variable="publisher"/>
